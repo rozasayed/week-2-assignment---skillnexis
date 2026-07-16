@@ -1,0 +1,4 @@
+python is a powerful programing language.
+it is easy to learn and use.
+python supports file handling.
+word counter program counts words, lines and characters.
